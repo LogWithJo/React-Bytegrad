@@ -1,0 +1,18 @@
+[
+	{
+		"badgeLetters": "YA",
+		"company": "Youssef Ashraf",
+		"daysAgo": "5",
+		"id": "1",
+		"relevanceScore": "1",
+		"title": "Title",
+		"description": "description",
+		"qualifications": "['qual', 'qual', 'qual', 'qual']",
+		"reviews": "['qual', 'qual', 'qual', 'qual']",
+		"duration": "string",
+		"salary": "string",
+		"location": "string",
+		"coverImgURL": "string",
+		"companyURL": "string"
+	}
+]

@@ -4,6 +4,7 @@ import FancyCounter from '@/pages/FancyCounter/FancyCounter';
 import TreckBag from '@/pages/TreckBag/TreckBag';
 import WordAnalytics from '@/pages/Word-Analytics/WordAnalytics';
 import Zustand from '@/pages/zustand/Zustand';
+import Rmtdev from '@/pages/rmtdev/components/App';
 
 interface appContextType {
 	info: { id: number; name: string; url?: string; element: React.ReactNode }[];
@@ -30,7 +31,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 		},
 		{ id: 9, name: 'evento', url: `${baseUrl}evento` },
 		{ id: 4, name: 'petsoft', url: `${baseUrl}petsoft` },
-		{ id: 5, name: 'rmtdev', url: `${baseUrl}rmtdev` },
+		{ id: 5, name: 'rmtdev', url: `${baseUrl}rmtdev`, element: <Rmtdev /> },
 		{ id: 6, name: 'trekbag', url: `${baseUrl}trekbag`, element: <TreckBag /> },
 		{
 			id: 7,
