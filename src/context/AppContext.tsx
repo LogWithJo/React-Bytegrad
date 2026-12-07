@@ -7,7 +7,12 @@ import Zustand from '@/pages/zustand/Zustand';
 import Rmtdev from '@/pages/rmtdev/components/App';
 
 interface appContextType {
-	info: { id: number; name: string; url?: string; element: React.ReactNode }[];
+	info: {
+		id: number;
+		name: string;
+		url?: string;
+		element?: React.ReactNode;
+	}[];
 }
 
 const wordAnalyticsContext = React.createContext<appContextType | undefined>(
