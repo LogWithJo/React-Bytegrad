@@ -10,7 +10,9 @@ export default function App() {
 			<Route path="/" element={<Home />}></Route>
 			<Route path="/rmtdev" element={<Rmtdev />} />
 			{info.map((project) => {
-				if (project.name === 'rmtdev') return null;
+				if (project.name === 'rmtdev') {
+					return <Route key={project.id} path="/rmtdev" element={<Rmtdev />} />;
+				}
 				return (
 					<Route
 						key={project.id}
