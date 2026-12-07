@@ -71,9 +71,12 @@ export function useActiveId() {
 	useEffect(() => {
 		const controller = new AbortController();
 		const handleHash = () => {
-			const id = window.location.hash.slice(1);
-			if (id === "") return null;
-			setActiveId(Number(id));
+			const hash = window.location.hash;
+			const jobId = hash.includes("#")
+				? hash.slice(hash.lastIndexOf("#") + 1)
+				: "";
+			const parsedId = Number(jobId);
+			if (Number.isFinite(parsedId) && parsedId > 0) setActiveId(parsedId);
 		};
 		handleHash();
 		window.addEventListener("hashchange", handleHash, {
