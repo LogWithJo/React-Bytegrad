@@ -2,9 +2,11 @@ import { useJobItem } from "../lib/hooks";
 import type { TJobInfo } from "../lib/type";
 import BookmarkIcon from "./BookmarkIcon";
 import Spinner from "./Spinner";
+import { useAppInfo } from "../store/AppInfo.store";
 
 export default function JobItemContent() {
-	const { job, isLoading } = useJobItem();
+	const activeId = useAppInfo((state) => state.activeId);
+	const { job, isLoading } = useJobItem(activeId);
 	return (
 		<>
 			{isLoading ? (
